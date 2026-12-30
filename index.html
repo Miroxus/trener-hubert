@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hybryda lokalnie | Hubert Duszyński – trener personalny w Siedlcach</title>
+  <title>Trener Hubert | Hubert Duszyński – trener personalny w Siedlcach</title>
   <meta name="description" content="Indywidualny plan treningowy, pomoc w odżywianiu i trening z konsultacją co tydzień w CityFit Blue w Galerii Siedlce. Umów bezpłatną konsultację." />
   <meta name="theme-color" content="#09090a" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preload" href="anton.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <script defer src="galeria.js"></script>
 </head>
 <body id="start">
   <header class="header">
@@ -20,7 +21,7 @@
       <nav class="nav-links" aria-label="Nawigacja">
         <a href="#oferta">Oferta</a>
         <a href="#dla-kogo">Dla kogo</a>
-        <a href="#jak-to-dziala">Jak to działa</a>
+        <a href="#efekty">Efekty</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
       <a class="btn compact" href="https://tally.so/r/Xxd9jg">Umów konsultację</a>
@@ -35,8 +36,8 @@
       <div class="container">
         <div class="hero-content">
           <p class="eyebrow"><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>CityFit Blue · Galeria&nbsp;Siedlce</p>
-          <h1 id="tytul">Hybryda<br /><span>lokalnie</span></h1>
-          <p class="lead">Trenujesz według indywidualnego planu, kiedy Ci pasuje. <strong>Raz w tygodniu ćwiczymy razem</strong> i sprawdzamy Twoje postępy.</p>
+          <h1 id="tytul">Trener<br /><span>Hubert</span></h1>
+          <p class="lead"><strong>Popraw sylwetkę i poczuj się pewniej we własnym ciele.</strong> Na bezpłatnej konsultacji pokażę Ci, od jakich ćwiczeń zacząć i jak często trenować, żeby osiągnąć Twój cel.</p>
           <a class="btn" href="https://tally.so/r/Xxd9jg"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></svg>Umów bezpłatną konsultację</a>
           <p class="note"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Z treningiem wstępnym. Bez zobowiązań.</p>
         </div>
@@ -44,38 +45,108 @@
     </section>
 
     <section id="oferta" aria-label="Co otrzymujesz">
-      <ul class="container benefits">
+      <ul class="container benefits" id="jak-to-dziala">
         <li>
           <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="6" y="5" width="20" height="24" rx="3"/><rect x="11" y="2" width="10" height="6" rx="2" fill="#141416"/><path d="M11 14h10m-10 5h10m-10 5h6"/></svg>
-          <div><h2>Plan treningowy</h2><p>Dopasowany do Twojego celu i&nbsp;czasu na trening.</p></div>
+          <div><h2>Plan treningowy</h2><p>Układam plan pod Twój cel. Między spotkaniami trenujesz, kiedy Ci pasuje.</p></div>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 11C5 5 1 16 7 26q3 5 9 2 6 3 9-2c6-10 2-21-9-15Z M16 11q0-5-5-7m6 4c0-4 3-6 8-6 0 4-3 6-8 6Z M9 17q0-2 2-3"/></svg>
-          <div><h2>Pomoc w odżywianiu</h2><p>Proste wskazówki, jak komponować codzienne posiłki.</p></div>
+          <div><h2>Pomoc w odżywianiu</h2><p>Pokażę Ci, jak dobierać porcje i&nbsp;komponować posiłki z produktów, które lubisz.</p></div>
         </li>
         <li>
           <svg aria-hidden="true" viewBox="0 0 32 32"><g transform="rotate(-45 16 16)"><rect x="5" y="7" width="5" height="18" rx="1.5"/><rect x="22" y="7" width="5" height="18" rx="1.5"/><path d="M10 14h12m-12 4h12M2 12v8m28-8v8"/></g></svg>
-          <div><h2>Spotkanie 1:1</h2><p>Co tydzień trening kontrolny z&nbsp;konsultacją. Łącznie 40–60 minut.</p></div>
+          <div><h2>Spotkanie na żywo</h2><p>Co tydzień łączymy trening z konsultacją (40–60 minut). Poprawiamy technikę i ustalamy, kiedy zwiększyć ciężar.</p></div>
         </li>
       </ul>
     </section>
 
     <div class="container two-col">
       <section id="dla-kogo">
-        <h2 class="section-title">Dla kogo jest hybryda?</h2>
-        <p>Chcesz poprawić sylwetkę, zbudować mięśnie lub zredukować tkankę tłuszczową? Pracuję z kobietami i mężczyznami z Siedlec i okolic. Możesz dopiero zaczynać albo mieć już za sobą lata treningów.</p>
+        <h2 class="section-title">Dla kogo jest współpraca ze&nbsp;mną?</h2>
+        <p><strong>Chcesz schudnąć, zbudować mięśnie albo poprawić sprawność?</strong> Pracuję z kobietami i mężczyznami z Siedlec i okolic. Możesz dopiero zaczynać przygodę z siłownią albo ćwiczyć od lat i czuć, że stoisz w miejscu.</p>
         <div id="o-mnie">
-          <h3>Hubert Duszyński</h3>
-          <p>Jestem trenerem personalnym w Siedlcach. Sam łączę trening siłowy, sporty walki i biegi długodystansowe. Pomogę Ci ułożyć treningi tak, żeby pasowały do Twojego tygodnia.</p>
+          <p>Jestem trenerem personalnym w Siedlcach. Trenuję siłowo od <strong>ponad 8&nbsp;lat</strong>, a od <strong>5&nbsp;lat</strong> zawodowo pomagam innym osiągać ich cele treningowe.</p>
+          <p>Pokażę Ci, jak wykonywać każde ćwiczenie i po czym poznać, że czas dołożyć ciężaru. Jeśli masz przed sobą trudniejszy tydzień, wspólnie ustalimy, które ćwiczenia warto zrobić, nawet gdy masz mało czasu.</p>
+          <p>Więcej efektów i opinie moich podopiecznych znajdziesz na Instagramie.</p>
+          <a class="instagram" href="https://www.instagram.com/hubert.progres/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+            @hubert.progres
+          </a>
         </div>
       </section>
-      <section id="jak-to-dziala">
-        <h2 class="section-title">Twój tydzień z planem</h2>
-        <ol class="steps">
-          <li><h3>Trenujesz w dogodnych porach</h3><p>Ćwiczysz samodzielnie według planu i zapisujesz ciężary w arkuszu.</p></li>
-          <li><h3>Wysyłasz krótkie podsumowanie</h3><p>Przed spotkaniem dajesz mi znać, jak poszły treningi, co udało się zmienić w jedzeniu i co sprawiło Ci trudność.</p></li>
-          <li><h3>Spotykamy się na siłowni</h3><p>W CityFit Blue sprawdzamy technikę i postępy. Ustalamy, co zmienić w kolejnym tygodniu.</p></li>
-        </ol>
+
+      <section id="efekty" aria-labelledby="galeria-tytul" aria-roledescription="karuzela">
+        <h2 class="section-title" id="galeria-tytul">Efekty moich podopiecznych</h2>
+        <div class="comparison"><span>Przed</span><span>Po</span></div>
+        <div class="gallery" id="przemiany" role="group" aria-label="Zdjęcia przed i po współpracy" tabindex="0">
+          <figure>
+            <img src="efekty/monika.webp" width="1080" height="760" loading="lazy" alt="Monika przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Monika</strong><span>12 miesięcy</span>
+              <p>10 kg mniej, 20 cm mniej w talii i dwa rozmiary w&nbsp;dół.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/radek.webp" width="1080" height="760" loading="lazy" alt="Radek przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Radek</strong><span>3 miesiące</span>
+              <p>5 kg mniej i 8,5 cm mniej w pasie. Mocniejsze nogi i lepsza forma na boisku.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/mariola.webp" width="1080" height="760" loading="lazy" alt="Mariola przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Mariola</strong>
+              <p>10 kg mniej na wadze i 13 cm mniej w talii.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/dawid.webp" width="1080" height="760" loading="lazy" alt="Dawid przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Dawid</strong><span>4 miesiące</span>
+              <p>Dawid podnosi większe ciężary i czuje się pewniej.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/rafal.webp" width="1080" height="760" loading="lazy" alt="Rafał przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Rafał</strong><span>3 miesiące</span>
+              <p>10 cm mniej w pasie. Dotychczasowe ubrania stały się za duże.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/michal.webp" width="1080" height="760" loading="lazy" alt="Michał przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Michał</strong><span>4 miesiące</span>
+              <p>Więcej siły, lepsza postawa i lepsze samopoczucie.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/krzysztof.webp" width="1080" height="760" loading="lazy" alt="Krzysztof przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Krzysztof</strong><span>1 miesiąc</span>
+              <p>Z 88 do 83 kg. Więcej energii i regularne treningi.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="efekty/krzysztof-2.webp" width="1080" height="760" loading="lazy" alt="Krzysztof przed rozpoczęciem współpracy i po niej" />
+            <figcaption>
+              <strong>Krzysztof</strong>
+              <p>30 kg tkanki tłuszczowej mniej. Utrzymał efekty także po kilku miesiącach przerwy od treningów.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="gallery-nav" hidden>
+          <button type="button" aria-label="Poprzednia przemiana" aria-controls="przemiany" data-step="-1">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>
+          </button>
+          <span class="counter" aria-hidden="true"></span>
+          <span class="sr-only" aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="Następna przemiana" aria-controls="przemiany" data-step="1">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>
+          </button>
+        </div>
       </section>
     </div>
 
