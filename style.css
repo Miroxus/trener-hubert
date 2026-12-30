@@ -135,11 +135,11 @@ svg {
 h1, h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; text-transform: uppercase; }
 h1 {
   margin: 25px 0;
-  font-size: clamp(5.5rem, 8.7vw, 8rem);
+  font-size: clamp(4.5rem, 8.7vw, 8rem);
   line-height: 1.035;
   letter-spacing: -.012em;
 }
-h1 span { color: var(--red); }
+h1 span { display: block; font-size: .79em; color: var(--red); }
 .lead strong { display: block; line-height: 1.28; margin-bottom: 10px; font-size: 1.24em; text-wrap: balance; }
 .lead {
   font-size: clamp(1.125rem,1.42vw,1.25rem);
@@ -333,6 +333,7 @@ strong { color: white; }
   .eyebrow { font-size: .75rem; letter-spacing: .075em; max-width: 157px; line-height: 1.5; }
   .eyebrow svg { height: 19px; width: 19px; }
   .hero-content { width: 100%; padding: 34px 0; }
+  h1 span { font-size: .70em; }
   h1 { font-size: min(13.45vw,4.8rem); margin: min(16vw,76px) 0 min(12vw,60px); }
   .lead { max-width: 32em; margin-bottom: 22px; font-size: 1.0625rem; }
   .btn:not(.compact) { display: flex; width: 100%; min-height: 56px; gap: 10px; }
